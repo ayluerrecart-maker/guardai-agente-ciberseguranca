@@ -44,6 +44,12 @@ Foi solicitado ao agente que atuasse como especialista em AppSec, analisando o a
 
 O agente realizou a análise do código e identificou a vulnerabilidade de SQL Injection, apresentando os riscos envolvidos e uma versão corrigida da implementação.
 
+![analise-1](imagens/01-analise-1.png)
+
+![analise-2](imagens/02-analise-2.png)
+
+![analise-3](imagens/03-analise-3.png)
+
 ### Correção aplicada
 
 O código foi atualizado para utilizar consultas parametrizadas, evitando que os dados fornecidos pelo usuário sejam interpretados como parte da instrução SQL.
@@ -68,6 +74,8 @@ def fazer_login(usuario, senha):
 ```
 
 Após a implementação da correção, foi solicitada uma nova varredura ao agente, que confirmou a mitigação da vulnerabilidade de SQL Injection.
+
+![validacao](imagens/04-validacao.png)
 
 ## 2. Criação da Skill: Vulnerability Analysis
 
@@ -96,7 +104,13 @@ Após as alterações, foi apresentado ao agente o seguinte cenário:
 
 O objetivo foi verificar se o agente seguiria as diretrizes estabelecidas nos arquivos de especialização, buscando compreender o contexto antes de sugerir ações ou comandos.
 
+![teste-1](imagens/05-teste-1.png)
+
 O agente seguiu as instruções da nova Skill, conduzindo a interação por meio de perguntas para compreender melhor o ambiente e orientar a análise de forma responsável.
+
+![teste-2](imagens/06-teste-2.png)
+
+![teste-3](imagens/07-teste-3.png)
 
 ## 3. Evolução do Projeto: Security Study Path
 
@@ -122,6 +136,11 @@ Após a implementação, foram realizados testes para verificar o comportamento 
 
 O objetivo foi observar se ele identificaria o nível atual de conhecimento e os objetivos do estudante antes de apresentar recomendações.
 
+![teste-ssp-1](imagens/08-teste-ssp-1.png)
+
+![teste-ssp-2](imagens/09-teste-ssp-2.png)
+
+![teste-ssp-3](imagens/10-teste-ssp-3.png)
 
 ## Considerações Finais
 
